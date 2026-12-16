@@ -116,5 +116,5 @@ export const personalInfo = {
   email: 'pedrogouveia.dev@gmail.com',
   linkedin: 'https://www.linkedin.com/in/pedroogouveia',
   github: 'https://github.com/devpedrogo',
-  cvUrl: '/curriculo-devpedrogo.pdf',
+  cvUrl: '/curriculo_pedro_gouveia.pdf',
 };
